@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T08:56:47.014Z",
+  "checkedAt": "2026-12-17T15:41:29.327Z",
   "overall": "degraded",
   "apps": [
     {
@@ -12,9 +12,9 @@
     {
       "key": "renevo",
       "name": "Renevo",
-      "state": "up",
+      "state": "slow",
       "fails": 0,
-      "since": "2026-10-16T15:54:09.313Z"
+      "since": "2026-12-17T15:41:29.327Z"
     },
     {
       "key": "domainvera",
